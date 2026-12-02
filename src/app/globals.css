@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f9fbfa;
+  --foreground: #18221e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background-color: #f9fbfa;
+  background-image:
+    linear-gradient(to right, rgba(110, 145, 130, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(110, 145, 130, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: #18221e;
+}

@@ -1,0 +1,48 @@
+{
+  "personal": {
+    "fullName": "Mario Rossi",
+    "email": "mario.rossi@example.com",
+    "phone": "+39 333 000 0000",
+    "location": "Milan, Italy",
+    "linkedinUrl": "https://www.linkedin.com/in/example",
+    "workAuthorizationEU": true,
+    "noticePeriod": "1 month",
+    "expectedRalEur": 55000
+  },
+  "languages": [
+    { "name": "Italian", "level": "Native" },
+    { "name": "English", "level": "C1 / Fluent" }
+  ],
+  "education": [
+    {
+      "institution": "Universita Commerciale Luigi Bocconi",
+      "degree": "MSc in Finance",
+      "location": "Milan, Italy",
+      "startDate": "2022-09",
+      "endDate": "2024-07",
+      "grade": "110/110 cum laude",
+      "highlights": [
+        "Relevant Coursework: Corporate Valuation, M&A, Derivatives, Fixed Income, Financial Econometrics"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Example Investment Bank",
+      "role": "Investment Banking Off-Cycle Analyst (M&A)",
+      "location": "Milan, Italy",
+      "startDate": "2024-09",
+      "endDate": "Present",
+      "bullets": [
+        "Built 3-statement, DCF, and LBO valuation models for EUR 300M+ Italian mid-market industrial M&A mandates",
+        "Prepared client pitchbooks, Information Memoranda, and trading/transaction comparable analyses",
+        "Coordinated virtual data room due diligence across legal, tax, and commercial advisors"
+      ]
+    }
+  ],
+  "skills": {
+    "financial": ["DCF", "LBO", "Trading & Transaction Comps", "M&A Modeling", "Credit Analysis"],
+    "technical": ["Excel (VBA)", "Bloomberg Terminal", "FactSet", "Capital IQ", "Python", "SQL"],
+    "certifications": ["CFA Level I Candidate"]
+  }
+}
